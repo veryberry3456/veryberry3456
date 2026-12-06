@@ -1,6 +1,6 @@
 🎬 `INT. 압구정딸기 작업실 - 낮`
 
-<p align="center"><strong>🍓 압구정딸기</strong><br><em>(노트를 슬쩍 내밀며)</em></p>
+<p align="center"><strong>압구정딸기🍓</strong><br><em>(노트를 슬쩍 내밀며)</em></p>
 
 <h1 align="center">요즘 어떤 이야기 쓰고 계세요?</h1>
 
